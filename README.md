@@ -5,13 +5,13 @@
 [![Docker](https://img.shields.io/badge/Docker-Ready-blue.svg)](https://docker.com)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-orange.svg)](CONTRIBUTING.md)
 
-> A curated list of **50 awesome open-source, self-hosted tools** with ready-to-use Docker Compose configurations. Take control of your data and infrastructure with these free alternatives to popular SaaS services.
+> A curated list of **51 awesome open-source, self-hosted tools** with ready-to-use Docker Compose configurations. Take control of your data and infrastructure with these free alternatives to popular SaaS services.
 
 All tools are production-ready, include latest 2024 versions, and come with comprehensive documentation and setup instructions.
 
 ## 📋 Quick Index
 
-**Total Tools: 50** | **Categories: 22** | **Port Range: 8300-8641**
+**Total Tools: 51** | **Categories: 22** | **Port Range: 8300-8642**
 
 ## 🗂️ **Directory Structure**
 
@@ -20,7 +20,7 @@ tools/
 ├── development/           # 21 Development & Infrastructure Tools
 │   ├── ci-cd/            # Jenkins
 │   ├── git-repositories/ # GitLab, Gitea
-│   ├── monitoring/       # Prometheus, Grafana, SigNoz, Sentry, Jaeger
+│   ├── monitoring/       # Prometheus, Grafana, SigNoz, Sentry, Jaeger, SiteWatcher
 │   ├── containers/       # Portainer
 │   ├── proxy-networking/ # Traefik
 │   ├── file-storage/     # Nextcloud
@@ -66,6 +66,7 @@ tools/
 | **SigNoz** | `development/monitoring/signoz/` | 8629-8631 | Open source Datadog alternative |
 | **Sentry** | `development/monitoring/sentry/` | 8632 | Error tracking and performance monitoring |
 | **Jaeger** | `development/monitoring/jaeger/` | 8633-8640 | Distributed tracing system |
+| **SiteWatcher** | `development/monitoring/sitewatcher/` | 8642 | Website uptime, TLS and domain expiry monitoring |
 
 ### **Containers & Orchestration**
 | Tool | Location | Port(s) | Description |
@@ -195,7 +196,7 @@ tools/
 
 ### Prerequisites
 - Docker & Docker Compose installed
-- Ports 8300-8641 available
+- Ports 8300-8642 available
 - At least 4GB RAM recommended
 
 ### Launch Any Tool
@@ -268,7 +269,7 @@ Comprehensive business solution:
 
 ## 📊 Statistics
 
-- **Total Tools:** 50
+- **Total Tools:** 51
 - **Categories:** 24
 - **Docker Images:** Latest 2024 versions
 - **Database Systems:** PostgreSQL, MySQL, MariaDB, SQLite, Redis
